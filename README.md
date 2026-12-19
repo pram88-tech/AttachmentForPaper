@@ -10,4 +10,4 @@
 Some UDF Codes written in C programming language
 
 "Simulation Data.xlsx"
-A spreadsheet containing 50 computer simulation / data samples for surrogate model training
+A spreadsheet containing 50 CFD simulations / data samples for surrogate model training
